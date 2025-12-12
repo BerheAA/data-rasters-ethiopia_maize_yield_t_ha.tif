@@ -1,0 +1,1 @@
+Place your Ethiopia ET0, soil N, and yield GeoTIFF rasters in this folder.

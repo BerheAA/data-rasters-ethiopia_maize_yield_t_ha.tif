@@ -1,0 +1,11 @@
+
+streamlit
+geopandas
+rioxarray
+xarray
+rasterio
+rasterstats
+plotly
+matplotlib
+numpy
+pandas
